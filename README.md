@@ -101,3 +101,8 @@ Archived conversation history is read from DSH's durable Session log only when t
 ## License
 
 MIT. The initial implementation is derived from DeepSeek Harness conventions and APIs; see the repository history for changes.
+
+## 验证地图 / Verification map
+
+见 [docs/verification-map.md](docs/verification-map.md)（版本绑定的验证入口、正反例与未核边界）。
+See [docs/verification-map.md](docs/verification-map.md) for the version-bound verification map.
